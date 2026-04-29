@@ -1,0 +1,168 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    box-sizing: border-box;
+    background-image: linear-gradient(#0096ffdd,#a580ffdd) ;
+    
+}
+.Pic{
+    background: url('back.png');
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+
+header{
+    background-image: linear-gradient(#a400ff,#0096ff);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    align-items: center;
+    
+}
+header h1{
+    color: white;
+    font-size: 30px;
+    }
+ header h1 span{
+    color: #ff1f00; 
+}
+header nav ul{
+    display: flex;
+}
+header nav ul li{
+    list-style: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    margin: 5px;
+    color: #bfffea;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(12,1fr) ;
+    gap:10px;
+    max-width: 1200px;
+    margin: 0 20px;
+    padding: 20pz;
+    height: 100vh;
+    align-content: center;
+    
+    
+}
+.grid img{
+    grid-column: span 5;
+    width: 100%;
+    border-radius: 100px 20px 100px 20px;
+}
+.grid .welcome{
+    grid-column:  7 / span 5;
+    text-align: center;
+    font-size: clamp(20px,20vw,20px);
+    flex-direction: column;
+    justify-content: center;
+    
+    
+}
+.grid .welcome p{
+    box-shadow: 1px 1px 1px 1px;
+    color: whitesmoke;
+}
+@media screen and (max-width:930px){
+    .grid img {
+       grid-column: 2 / span 10; 
+    }
+    .grid .welcome{
+        grid-column: 1 / span 12;
+        text-align: center;
+        color: white;
+        font-weight: bold;
+        backdrop-filter: blur(10px);
+        border-radius: 10px 10px 10px 10px;
+        
+    }
+    header nav ul li a {
+        font-size: 13px;
+    }
+    
+    }
+ .report {   
+    
+     height: 100vh;
+     align-content: center;
+     background: url('download.jpeg');
+     background-attachment: fixed;
+     background-size: cover;
+     background-position: fixed;
+ }
+.report .title{
+    color: red;
+    text-align: center;
+  
+    
+}
+.text {
+   background: #bfbfffb4;
+    border:none;
+    border-radius: 100px 20px 100px 20px;
+    color: #87001c;
+    height: 300px;
+    width: 300px;
+    padding: min(5%,100px);
+    
+    
+    
+  
+    
+}
+.all {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+   
+.sub{
+    text-align: center;
+}
+.sub input{
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-image: linear-gradient(#ff4900dd,#00ffffdd) ;
+    border: none;
+    transition: 1s ease;
+}
+.sub input:hover {
+    transition: 1s ease-out;
+    transform: scale(1.5);
+   background-color: #ce00ff;
+}
+.skills {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    min-height: 100vh;
+    margin: 0 10px;
+    gap:10px;
+    }
+    
+ .skills .cards {
+     grid-column: span 4;
+     background-color: #871780;
+     padding: 10px 20px;
+     border-radius: 0 50px 0 50px;
+     
+     
+ }
+ .skills .Q{
+     grid-column: span 12;
+     text-align: center;
+     font-weight: bold;
+     
+ }
